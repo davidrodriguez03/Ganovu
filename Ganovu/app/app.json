@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Ganovu",
+    "slug": "ganovu-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/ganovu-logo.png",
+    "scheme": "ganovu",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "co.ganovu.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F8F4EA",
+        "foregroundImage": "./assets/images/ganovu-logo.png"
+      },
+      "predictiveBackGestureEnabled": true,
+      "package": "co.ganovu.app"
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/ganovu-logo.png"
+    },
+    "plugins": [
+      [
+        "expo-router",
+        {
+          "headers": {
+            "Cross-Origin-Embedder-Policy": "credentialless",
+            "Cross-Origin-Opener-Policy": "same-origin"
+          }
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F8F4EA",
+          "image": "./assets/images/ganovu-logo.png",
+          "imageWidth": 180
+        }
+      ],
+      "expo-sqlite"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
