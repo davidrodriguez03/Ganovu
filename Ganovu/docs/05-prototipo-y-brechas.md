@@ -27,3 +27,6 @@ El prototipo permite mostrar la captura en campo con datos ficticios. La prueba 
 ## Siguiente incremento propuesto
 
 Validar UX-01 en condiciones representativas y resolver PO-03 a PO-07. Con esas decisiones se pueden estimar identidad y permisos, sincronización verificable y retiro sanitario como dependencias del piloto. Revisar la política y las cuotas de IA en PO-08 y PO-11 antes de exponer el chat a clientes.
+
+
+El [inventario de pendientes por pantalla y flujo](06-pendientes-del-codigo.md) detalla los controles de muestra y el trabajo concreto que falta desarrollar.
