@@ -1,12 +1,15 @@
 # Ganovu — Análisis de negocio y Product Backlog
 Versión 0.1 | Borrador para aprobación de socios | 14 diciembre 2026
 
+Revisión del 15 de diciembre de 2026: consultar [hallazgos, dependencias y requisitos candidatos](04-business-analysis.md) y [decisiones pendientes del Product Owner](02-decisions.md). Los IDs, criterios y prioridades de la tabla conservan su estado de propuesta.
+
 ## Negocio
 Problema: registros dispersos en cuadernos y Excel, decisiones tardías y poca trazabilidad. Cliente inicial: fincas lecheras colombianas de 5 a 300+ animales. Comprador: propietario; usuarios: administrador, trabajador y veterinario. Valor: registrar una vez, incluso sin señal, y obtener información confiable. Hipótesis: ahorrar tiempo y evitar errores genera disposición a pagar. Validar mediante entrevistas, observación de ordeños, comparación con cuaderno y prueba de precios. Competencia y costos aún no investigados.
 
-## Alcance incremental propuesto
-- MVP 0: prototipo navegable, sin datos reales; validar flujo con trabajadores.
-- MVP 1: piloto de ordeño, animales, permisos, sincronización, auditoría, retiro sanitario básico y resumen.
+## Alcance incremental
+
+- MVP 0, alcance aprobado en PO-02: prototipo del flujo de ordeño con datos ficticios, incluida la simulación de pérdida de señal y del estado pendiente de sincronización.
+- MVP 1, alcance aprobado en PO-02: piloto en una finca con padrón básico, registro y cierre offline, resumen, permisos, auditoría de correcciones, conflictos visibles y retiro sanitario básico. Las reglas de operación siguen pendientes.
 - MVP 2: completar piloto operativo con reproducción, salud, inventario y tareas.
 - MVP 3: operación avanzada, finanzas, alimentación, Excel, directorio y citas veterinarias.
 - MVP 4: comercialización, suscripciones, mensajería y asistente IA. Preparar arquitectura de permisos y cuotas desde el inicio; no construir todo anticipadamente.
@@ -85,3 +88,5 @@ Memoria de conversación persistida en servidor, últimos mensajes + resumen de 
 Product Owner: socio designado; Scrum Master: facilitador designado; desarrolladores: equipo humano apoyado por Codex. Sprints propuestos de dos semanas; planificación, coordinación diaria, review con usuarios y retrospectiva. Backlog refinado continuamente. Estado inicial de todas las historias: propuesta; estimación pendiente. Definition of Ready: criterios verificables, reglas aprobadas, dependencias y tamaño claros. Definition of Done: revisión humana, pruebas unitarias/integración y permisos/offline según aplique, documentación actualizada, sin fallos críticos, incremento demostrable. No declarar pruebas ejecutadas si no lo fueron.
 
 Fuente base: Ganovu_documento_para_socios.pdf, 22 páginas. N identifica ampliaciones de esta conversación; la priorización y criterios son propuestas, no acuerdos existentes.
+
+Inventario actualizado: [evidencia del prototipo y brechas](05-prototipo-y-brechas.md).
